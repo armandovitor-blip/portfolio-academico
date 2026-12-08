@@ -45,3 +45,19 @@ Investigation of bioactive compounds and their potential applications in experim
 Histopathological evaluation, preclinical studies and experimental models in biomedical research.
 
 Project descriptions and research outputs will be added as they become available for public sharing.
+
+📚 Scientific Publications & Academic Activities
+
+📝 Scientific Publications
+
+* Scientific abstracts published in academic conference proceedings.
+
+🎤 Scientific Events
+
+* Scientific presentations at the Scientific Initiation Seminar (SEMIC).
+* Participation in academic and scientific events.
+
+🔬 Undergraduate Research
+
+* Participation in CNPq-funded undergraduate research activities.
+* Scientific research and academic knowledge dissemination.
