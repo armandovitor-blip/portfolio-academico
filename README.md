@@ -27,3 +27,21 @@ Interested in applying computational tools, data analysis and artificial intelli
 📍 Maranhão, Brazil 🇧🇷
 
 Passionate about science, research and the development of knowledge through interdisciplinary approaches.
+
+🔬 Research Projects
+
+My academic research interests and scientific activities include:
+
+🧬 HPV and Oncology
+
+Research on medicinal plants and their potential biological effects in HPV-associated carcinogenesis.
+
+🌿 Medicinal Plants and Natural Products
+
+Investigation of bioactive compounds and their potential applications in experimental research.
+
+🔬 Experimental Research
+
+Histopathological evaluation, preclinical studies and experimental models in biomedical research.
+
+Project descriptions and research outputs will be added as they become available for public sharing.
